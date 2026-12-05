@@ -10,8 +10,6 @@ substitutions:
 bk72xx:
   board: wb2s    # https://docs.libretiny.eu/boards/wb2s/
                  # https://developer.tuya.com/en/docs/iot/wb2s-module-datasheet?id=K9ghecl7kc479
-  framework:
-    version: dev
 
 web_server:
   version: 3

@@ -12,8 +12,6 @@ substitutions:
 bk72xx:
   board: cb2s    # https://docs.libretiny.eu/boards/cb2s
                  # https://developer.tuya.com/en/docs/iot/cb2s-module-datasheet?id=Kafgfsa2aaypq
-  framework:
-    version: dev
 
 web_server:
   version: 3
